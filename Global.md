@@ -20,14 +20,25 @@
 ***
 ## Float NightStart DayStart();
 "Return a float {hours.secs} when night start"
+***
 ## HitResult OutHit TraceLineFromMouse2DVectorTo3DWorldVector();
 "Return [HitResult](https://docs.unrealengine.com/4.27/en-US/BlueprintAPI/Collision/BreakHitResult/) based on mouse position [can only be call from client]"
+***
 ## Bool IsPlayerFree();
 "Return true if player is not doing action like falling/Climbing/SelectingItem/ClimbLadder/Looting/backPack or driver a car [can only be call from client]"
+***
 ## Bool IsPlayerAiming();
 "Return true if player is aiming with any items [can only be call from client]"
+***
 ## Void AddScreenNotification(Bool IsPositive,Text Text);
 "Add a positive or negative notification with Text [can only be call from client]"
+***
 ## Bool IsActorVisibleOnScreen(AActor actor);
 "Return true if actor is on screen location"
+***
+## Void AddProgressToAchievement(Name AchievementAPIName, Float Value);
+"Increase the progression of a steam achievement"
+***
+## Void UnlockAchievement(Name AchievementAPIName);
+"Increase the progression of a steam achievement"
 
