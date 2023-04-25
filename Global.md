@@ -40,5 +40,5 @@
 "Increase the progression of a steam achievement"
 ***
 ## Void UnlockAchievement(Name AchievementAPIName);
-"Increase the progression of a steam achievement"
+"Unlock a steam achievement"
 
